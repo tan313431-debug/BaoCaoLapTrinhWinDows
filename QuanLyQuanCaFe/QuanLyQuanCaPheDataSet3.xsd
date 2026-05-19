@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="QuanLyQuanCaPheDataSet3" targetNamespace="http://tempuri.org/QuanLyQuanCaPheDataSet3.xsd" xmlns:mstns="http://tempuri.org/QuanLyQuanCaPheDataSet3.xsd" xmlns="http://tempuri.org/QuanLyQuanCaPheDataSet3.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections>
+          <Connection AppSettingsObjectName="Settings" AppSettingsPropertyName="QuanLyQuanCaPheConnectionString" ConnectionStringObject="" IsAppSettingsProperty="true" Modifier="Assembly" Name="QuanLyQuanCaPheConnectionString (Settings)" ParameterPrefix="@" PropertyReference="ApplicationSettings.QuanLyQuanCaFe.Properties.Settings.GlobalReference.Default.QuanLyQuanCaPheConnectionString" Provider="System.Data.SqlClient" />
+        </Connections>
+        <Tables>
+          <TableAdapter BaseClass="System.ComponentModel.Component" DataAccessorModifier="AutoLayout, AnsiClass, Class, Public" DataAccessorName="BangLuongTableAdapter" GeneratorDataComponentClassName="BangLuongTableAdapter" Name="BangLuong" UserDataComponentName="BangLuongTableAdapter">
+            <MainSource>
+              <DbSource ConnectionRef="QuanLyQuanCaPheConnectionString (Settings)" DbObjectType="Unknown" FillMethodModifier="Public" FillMethodName="Fill" GenerateMethods="Both" GenerateShortCommands="false" GeneratorGetMethodName="GetData" GeneratorSourceName="Fill" GetMethodModifier="Public" GetMethodName="GetData" QueryType="Rowset" ScalarCallRetval="System.Object, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" UseOptimisticConcurrency="true" UserGetMethodName="GetData" UserSourceName="Fill">
+                <SelectCommand>
+                  <DbCommand CommandType="Text" ModifiedByUser="true">
+                    <CommandText>SELECT 
+    b.MaBL, 
+    b.MaNV, 
+    n.TenNV, 
+    b.Thang, 
+    b.Nam, 
+    b.LuongCoBan, 
+    b.GioOT0, 
+    b.GioOT1, 
+    b.GioOT2, 
+    b.PhuCap, 
+    b.ThucLanh, 
+    b.NgayTinh 
+FROM dbo.BangLuong b
+INNER JOIN dbo.NhanVien n ON b.MaNV = n.MaNV</CommandText>
+                    <Parameters />
+                  </DbCommand>
+                </SelectCommand>
+              </DbSource>
+            </MainSource>
+            <Mappings>
+              <Mapping SourceColumn="MaBL" DataSetColumn="MaBL" />
+              <Mapping SourceColumn="MaNV" DataSetColumn="MaNV" />
+              <Mapping SourceColumn="Thang" DataSetColumn="Thang" />
+              <Mapping SourceColumn="Nam" DataSetColumn="Nam" />
+              <Mapping SourceColumn="LuongCoBan" DataSetColumn="LuongCoBan" />
+              <Mapping SourceColumn="GioOT0" DataSetColumn="GioOT0" />
+              <Mapping SourceColumn="GioOT1" DataSetColumn="GioOT1" />
+              <Mapping SourceColumn="GioOT2" DataSetColumn="GioOT2" />
+              <Mapping SourceColumn="PhuCap" DataSetColumn="PhuCap" />
+              <Mapping SourceColumn="ThucLanh" DataSetColumn="ThucLanh" />
+              <Mapping SourceColumn="NgayTinh" DataSetColumn="NgayTinh" />
+              <Mapping SourceColumn="TenNV" DataSetColumn="TenNV" />
+            </Mappings>
+            <Sources />
+          </TableAdapter>
+        </Tables>
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="QuanLyQuanCaPheDataSet3" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:Generator_UserDSName="QuanLyQuanCaPheDataSet3" msprop:EnableTableAdapterManager="True" msprop:Generator_DataSetName="QuanLyQuanCaPheDataSet3">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="BangLuong" msprop:Generator_RowClassName="BangLuongRow" msprop:Generator_RowEvHandlerName="BangLuongRowChangeEventHandler" msprop:Generator_RowDeletedName="BangLuongRowDeleted" msprop:Generator_RowDeletingName="BangLuongRowDeleting" msprop:Generator_RowEvArgName="BangLuongRowChangeEvent" msprop:Generator_TablePropName="BangLuong" msprop:Generator_RowChangedName="BangLuongRowChanged" msprop:Generator_UserTableName="BangLuong" msprop:Generator_RowChangingName="BangLuongRowChanging" msprop:Generator_TableClassName="BangLuongDataTable" msprop:Generator_TableVarName="tableBangLuong">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="MaBL" msdata:ReadOnly="true" msdata:AutoIncrement="true" msdata:AutoIncrementSeed="-1" msdata:AutoIncrementStep="-1" msprop:Generator_UserColumnName="MaBL" msprop:Generator_ColumnPropNameInTable="MaBLColumn" msprop:Generator_ColumnPropNameInRow="MaBL" msprop:Generator_ColumnVarNameInTable="columnMaBL" type="xs:int" />
+              <xs:element name="MaNV" msprop:Generator_UserColumnName="MaNV" msprop:Generator_ColumnPropNameInTable="MaNVColumn" msprop:Generator_ColumnPropNameInRow="MaNV" msprop:Generator_ColumnVarNameInTable="columnMaNV" type="xs:int" minOccurs="0" />
+              <xs:element name="Thang" msprop:Generator_UserColumnName="Thang" msprop:Generator_ColumnPropNameInTable="ThangColumn" msprop:Generator_ColumnPropNameInRow="Thang" msprop:Generator_ColumnVarNameInTable="columnThang" type="xs:int" minOccurs="0" />
+              <xs:element name="Nam" msprop:Generator_UserColumnName="Nam" msprop:Generator_ColumnPropNameInTable="NamColumn" msprop:Generator_ColumnPropNameInRow="Nam" msprop:Generator_ColumnVarNameInTable="columnNam" type="xs:int" minOccurs="0" />
+              <xs:element name="LuongCoBan" msprop:Generator_UserColumnName="LuongCoBan" msprop:Generator_ColumnPropNameInTable="LuongCoBanColumn" msprop:Generator_ColumnPropNameInRow="LuongCoBan" msprop:Generator_ColumnVarNameInTable="columnLuongCoBan" type="xs:decimal" minOccurs="0" />
+              <xs:element name="GioOT0" msprop:Generator_UserColumnName="GioOT0" msprop:Generator_ColumnPropNameInTable="GioOT0Column" msprop:Generator_ColumnPropNameInRow="GioOT0" msprop:Generator_ColumnVarNameInTable="columnGioOT0" type="xs:double" minOccurs="0" />
+              <xs:element name="GioOT1" msprop:Generator_UserColumnName="GioOT1" msprop:Generator_ColumnPropNameInTable="GioOT1Column" msprop:Generator_ColumnPropNameInRow="GioOT1" msprop:Generator_ColumnVarNameInTable="columnGioOT1" type="xs:double" minOccurs="0" />
+              <xs:element name="GioOT2" msprop:Generator_UserColumnName="GioOT2" msprop:Generator_ColumnPropNameInTable="GioOT2Column" msprop:Generator_ColumnPropNameInRow="GioOT2" msprop:Generator_ColumnVarNameInTable="columnGioOT2" type="xs:double" minOccurs="0" />
+              <xs:element name="PhuCap" msprop:Generator_UserColumnName="PhuCap" msprop:Generator_ColumnPropNameInTable="PhuCapColumn" msprop:Generator_ColumnPropNameInRow="PhuCap" msprop:Generator_ColumnVarNameInTable="columnPhuCap" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ThucLanh" msprop:Generator_UserColumnName="ThucLanh" msprop:Generator_ColumnPropNameInTable="ThucLanhColumn" msprop:Generator_ColumnPropNameInRow="ThucLanh" msprop:Generator_ColumnVarNameInTable="columnThucLanh" type="xs:decimal" minOccurs="0" />
+              <xs:element name="NgayTinh" msprop:Generator_UserColumnName="NgayTinh" msprop:Generator_ColumnPropNameInTable="NgayTinhColumn" msprop:Generator_ColumnPropNameInRow="NgayTinh" msprop:Generator_ColumnVarNameInTable="columnNgayTinh" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="TenNV" msprop:Generator_ColumnPropNameInRow="TenNV" msprop:Generator_ColumnPropNameInTable="TenNVColumn" msprop:Generator_ColumnVarNameInTable="columnTenNV" msprop:Generator_UserColumnName="TenNV" minOccurs="0">
+                <xs:simpleType>
+                  <xs:restriction base="xs:string">
+                    <xs:maxLength value="100" />
+                  </xs:restriction>
+                </xs:simpleType>
+              </xs:element>
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="Constraint1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:BangLuong" />
+      <xs:field xpath="mstns:MaBL" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>
