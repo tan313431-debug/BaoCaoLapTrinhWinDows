@@ -118,82 +118,88 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
-  <data name="epduahau" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\epduahau.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="trahoanhai" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\trahoanhai.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="sting" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\sting.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="travai" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\travai.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="tragungmatong" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\tragungmatong.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="sinhtobo" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\sinhtobo.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="caphesuane" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\caphesuane.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Suachuahatdac" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Suachuahatdac.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="tradao" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\tradao.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="sinhtoxoai" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\sinhtoxoai.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="sinhtodau" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\sinhtodau.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="sinhtosapoche" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\sinhtosapoche.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="epoi" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\epoi.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="suachuaxoai" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\suachuaxoai.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="epcarot" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\epcarot.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="capheden" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\capheden.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="chonbigsai" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\chonbigsai.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="traoihong" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\traoihong.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="epthom" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\epthom.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="tratacximuoi" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\tratacximuoi.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="suachuanepcam" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\suachuanepcam.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="suachuachanhday" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\suachuachanhday.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="epcam" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\epcam.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="sting" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sting.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="sauchuadauhatdac" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\sauchuadauhatdac.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="eptao" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\eptao.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="sinhtoxoai" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sinhtoxoai.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="traoihong" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\traoihong.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  <data name="chonbigsai" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\chonbigsai.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sinhtosapoche" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sinhtosapoche.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suachuaxoai" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suachuaxoai.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="banhgau" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\banhgau.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="852D192B-574E-42BC-AF72-AB086FFF3BC9" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\852D192B-574E-42BC-AF72-AB086FFF3BC9.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="capheden" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\capheden.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suachuachanhday" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suachuachanhday.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="trahoanhai" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\trahoanhai.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="eptao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\eptao.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="suachuanepcam" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\suachuanepcam.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tratacximuoi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tratacximuoi.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="epoi" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\epoi.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tragungmatong" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tragungmatong.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="epcam" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\epcam.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="travai" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\travai.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="caphesuane" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\caphesuane.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="epcarot" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\epcarot.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Suachuahatdac" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Suachuahatdac.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sinhtobo" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sinhtobo.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="sinhtodau" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\sinhtodau.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="epduahau" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\epduahau.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="tradao" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\tradao.jpg;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="852D192B-574E-42BC-AF72-AB086FFF3BC91" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\852D192B-574E-42BC-AF72-AB086FFF3BC91.JPG;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

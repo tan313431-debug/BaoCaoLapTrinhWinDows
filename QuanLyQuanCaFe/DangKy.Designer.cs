@@ -52,6 +52,8 @@
             this.ChucVu = new System.Windows.Forms.Label();
             this.CBChucVu = new System.Windows.Forms.ComboBox();
             this.dtNgaySinh = new System.Windows.Forms.DateTimePicker();
+            this.lbdiachi = new System.Windows.Forms.Label();
+            this.txtDiachi = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
             // btnDangKy
@@ -79,7 +81,7 @@
             // txtSDT
             // 
             this.txtSDT.BackColor = System.Drawing.Color.Azure;
-            this.txtSDT.Location = new System.Drawing.Point(141, 276);
+            this.txtSDT.Location = new System.Drawing.Point(141, 257);
             this.txtSDT.Name = "txtSDT";
             this.txtSDT.Size = new System.Drawing.Size(130, 20);
             this.txtSDT.TabIndex = 2;
@@ -88,7 +90,7 @@
             // HoTen
             // 
             this.HoTen.AutoSize = true;
-            this.HoTen.Location = new System.Drawing.Point(39, 85);
+            this.HoTen.Location = new System.Drawing.Point(36, 85);
             this.HoTen.Name = "HoTen";
             this.HoTen.Size = new System.Drawing.Size(43, 13);
             this.HoTen.TabIndex = 3;
@@ -115,7 +117,7 @@
             // txtEmail
             // 
             this.txtEmail.BackColor = System.Drawing.Color.Azure;
-            this.txtEmail.Location = new System.Drawing.Point(141, 317);
+            this.txtEmail.Location = new System.Drawing.Point(141, 292);
             this.txtEmail.Name = "txtEmail";
             this.txtEmail.Size = new System.Drawing.Size(130, 20);
             this.txtEmail.TabIndex = 6;
@@ -163,7 +165,7 @@
             // SDT
             // 
             this.SDT.AutoSize = true;
-            this.SDT.Location = new System.Drawing.Point(36, 279);
+            this.SDT.Location = new System.Drawing.Point(36, 260);
             this.SDT.Name = "SDT";
             this.SDT.Size = new System.Drawing.Size(75, 13);
             this.SDT.TabIndex = 12;
@@ -172,7 +174,7 @@
             // Email
             // 
             this.Email.AutoSize = true;
-            this.Email.Location = new System.Drawing.Point(36, 324);
+            this.Email.Location = new System.Drawing.Point(36, 292);
             this.Email.Name = "Email";
             this.Email.Size = new System.Drawing.Size(32, 13);
             this.Email.TabIndex = 13;
@@ -248,7 +250,7 @@
             // ChucVu
             // 
             this.ChucVu.AutoSize = true;
-            this.ChucVu.Location = new System.Drawing.Point(44, 463);
+            this.ChucVu.Location = new System.Drawing.Point(36, 462);
             this.ChucVu.Name = "ChucVu";
             this.ChucVu.Size = new System.Drawing.Size(48, 13);
             this.ChucVu.TabIndex = 24;
@@ -273,12 +275,32 @@
             this.dtNgaySinh.Size = new System.Drawing.Size(200, 20);
             this.dtNgaySinh.TabIndex = 26;
             // 
+            // lbdiachi
+            // 
+            this.lbdiachi.AutoSize = true;
+            this.lbdiachi.Location = new System.Drawing.Point(39, 328);
+            this.lbdiachi.Name = "lbdiachi";
+            this.lbdiachi.Size = new System.Drawing.Size(41, 13);
+            this.lbdiachi.TabIndex = 55;
+            this.lbdiachi.Text = "Địa Chỉ";
+            // 
+            // txtDiachi
+            // 
+            this.txtDiachi.BackColor = System.Drawing.Color.Azure;
+            this.txtDiachi.Location = new System.Drawing.Point(141, 325);
+            this.txtDiachi.Name = "txtDiachi";
+            this.txtDiachi.Size = new System.Drawing.Size(130, 20);
+            this.txtDiachi.TabIndex = 56;
+            this.txtDiachi.TextChanged += new System.EventHandler(this.txtDiachi_TextChanged);
+            // 
             // DangKy
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.LightYellow;
             this.ClientSize = new System.Drawing.Size(383, 549);
+            this.Controls.Add(this.txtDiachi);
+            this.Controls.Add(this.lbdiachi);
             this.Controls.Add(this.dtNgaySinh);
             this.Controls.Add(this.CBChucVu);
             this.Controls.Add(this.ChucVu);
@@ -303,7 +325,9 @@
             this.Controls.Add(this.labelDangKy);
             this.Controls.Add(this.btnDangKy);
             this.Name = "DangKy";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "DangKy";
+            this.Load += new System.EventHandler(this.DangKy_Load);
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -335,5 +359,7 @@
         private System.Windows.Forms.Label ChucVu;
         private System.Windows.Forms.ComboBox CBChucVu;
         private System.Windows.Forms.DateTimePicker dtNgaySinh;
+        private System.Windows.Forms.Label lbdiachi;
+        private System.Windows.Forms.TextBox txtDiachi;
     }
 }

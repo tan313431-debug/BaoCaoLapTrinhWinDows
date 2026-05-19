@@ -16,5 +16,15 @@ namespace QuanLyQuanCaFe
         {
             InitializeComponent();
         }
+
+        private void btnQuayLai_Click(object sender, EventArgs e)
+        {
+            DialogResult result = MessageBox.Show("Bạn có muốn quay lại  không?", "Xác nhận", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+            if (result == DialogResult.Yes)
+            {
+                this.Close();
+            }
+        }
     }
 }

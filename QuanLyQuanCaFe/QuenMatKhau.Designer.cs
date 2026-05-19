@@ -186,6 +186,7 @@
             this.btnQuayLai.TabIndex = 16;
             this.btnQuayLai.Text = "Quay Lại";
             this.btnQuayLai.UseVisualStyleBackColor = false;
+            this.btnQuayLai.Click += new System.EventHandler(this.btnQuayLai_Click);
             // 
             // QuenMatKhau
             // 
@@ -209,6 +210,7 @@
             this.Controls.Add(this.btnLuu);
             this.Controls.Add(this.btnLayMa);
             this.Name = "QuenMatKhau";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "QuenMatKhau";
             this.ResumeLayout(false);
             this.PerformLayout();

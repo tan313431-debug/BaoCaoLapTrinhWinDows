@@ -150,6 +150,7 @@
             this.Controls.Add(this.DangNhaplabel);
             this.Controls.Add(this.btnQuenMatKhau);
             this.Name = "DangNhap";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "DangNhap";
             this.Load += new System.EventHandler(this.DangNhap_Load);
             this.ResumeLayout(false);

@@ -63,6 +63,26 @@ namespace QuanLyQuanCaFe.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap _852D192B_574E_42BC_AF72_AB086FFF3BC9 {
+            get {
+                object obj = ResourceManager.GetObject("852D192B-574E-42BC-AF72-AB086FFF3BC9", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap _852D192B_574E_42BC_AF72_AB086FFF3BC91 {
+            get {
+                object obj = ResourceManager.GetObject("852D192B-574E-42BC-AF72-AB086FFF3BC91", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap banhgau {
             get {
                 object obj = ResourceManager.GetObject("banhgau", resourceCulture);

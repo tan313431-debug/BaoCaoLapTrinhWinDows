@@ -43,59 +43,61 @@ namespace QuanLyQuanCaFe
 
         private void btnDangNhap_Click(object sender, EventArgs e)
         {
-            string username = txtDangNhap.Text.Trim();
-            string password = txtMatKhau.Text.Trim();
+            string user = txtDangNhap.Text.Trim();
+            string pass = txtMatKhau.Text.Trim();
 
-            if (string.IsNullOrEmpty(username) || string.IsNullOrEmpty(password))
+           
+            using (SqlConnection conn = new SqlConnection(connStr))
             {
-                MessageBox.Show("Vui lòng nhập đầy đủ tài khoản và mật khẩu!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Warning);
-                return;
-            }
-
-            try
-            {
-                using (SqlConnection conn = new SqlConnection(connStr))
+                try
                 {
                     conn.Open();
-                    // Sử dụng truy vấn lấy toàn bộ thông tin tài khoản
-                    string query = "SELECT * FROM TaiKhoan WHERE Username = @user AND Password = @pass";
 
-                    SqlCommand cmd = new SqlCommand(query, conn);
-                    cmd.Parameters.AddWithValue("@user", username);
-                    cmd.Parameters.AddWithValue("@pass", password);
+                  
+                    string sql = @"SELECT tk.MaNV, nv.ChucVu 
+                           FROM TaiKhoan tk 
+                           JOIN NhanVien nv ON tk.MaNV = nv.MaNV 
+                           WHERE tk.Username = @user AND tk.Password = @pass";
 
-                    SqlDataAdapter da = new SqlDataAdapter(cmd);
-                    DataTable dt = new DataTable();
-                    da.Fill(dt);
+                    SqlCommand cmd = new SqlCommand(sql, conn);
+                    cmd.Parameters.AddWithValue("@user", user);
+                    cmd.Parameters.AddWithValue("@pass", pass);
 
-                    if (dt.Rows.Count > 0)
+                    SqlDataReader reader = cmd.ExecuteReader();
+
+                    if (reader.Read())
                     {
-                        // Lấy vai trò (Admin hoặc Staff) để sử dụng sau này
-                        string role = dt.Rows[0]["Role"].ToString();
+                        int maNV = Convert.ToInt32(reader["MaNV"]);
+                        string chucVu = reader["ChucVu"].ToString();
+                        reader.Close();
 
-                        MessageBox.Show("Đăng nhập thành công!", "Thông báo", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                     
+                        UserSession.MaNV = maNV;
+                        UserSession.Username = user;
+                        UserSession.Role = chucVu;
 
-                        // Chuyển sang màn hình chính và truyền quyền hạn
-                        ManHinhChinh f = new ManHinhChinh(username, role);
-                        f.Show();
+                        ManHinhChinh.currentRole = chucVu;
+                        ManHinhChinh.currentUser = user;
+
+                        MessageBox.Show("Đăng nhập thành công!");
                         this.Hide();
+                        ManHinhChinh f = new ManHinhChinh(user, chucVu);
+                        f.Show();
                     }
                     else
                     {
-                        MessageBox.Show("Sai tài khoản hoặc mật khẩu!", "Lỗi", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                        reader.Close();
+                        MessageBox.Show("Sai tài khoản hoặc mật khẩu!");
                     }
                 }
+                catch (Exception ex)
+                {
+                    MessageBox.Show("Lỗi: " + ex.Message);
+                }
             }
-            catch (Exception ex)
-            {
-                MessageBox.Show("Lỗi kết nối CSDL: " + ex.Message);
-            }
-        
-    }
-        
+        }
 
-        
-        
+
 
         private void btnQuenMatKhau_Click(object sender, EventArgs e)
         {
